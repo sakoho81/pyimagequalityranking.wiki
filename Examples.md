@@ -1,6 +1,6 @@
 # PyImageQualityRanking examples
 
-This page contains a couple of usage examples for *PyImageQualityRanking* software. You can download the example image data from [here](https://drive.google.com/folderview?id=0BwyyCzKabei_Y2xFUDdjUlhsNk0&usp=sharing).
+This page contains a couple of usage examples for *PyImageQualityRanking* software. You can download the example image data from [here](https://drive.google.com/drive/folders/0BwyyCzKabei_Y2xFUDdjUlhsNk0?resourcekey=0-Pt4R47t27p_zsF5p1b65jQ&usp=sharing).
 
 ## Finding good quality images
 
